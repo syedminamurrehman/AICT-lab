@@ -93,7 +93,7 @@ The C program runs independently and does not connect to the database.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/syedminamurrehman/AICT-lab
 cd aictlab
 ```
 
@@ -298,6 +298,8 @@ If you change these variables later, redeploy so the new values take effect.
 |---|---|
 | Project | Campus Commute & Meal Expense Tracker |
 | Course | AICT Lab |
+| CMS-ID | 1818-2026 |
+| Name | Syed Minam Ur Rehman|
 | Course code | CSIT-3101 |
 | Project type | Web application + C programming |
 | Database | Supabase PostgreSQL |
